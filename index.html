@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Proposta Comercial – Sistema de Monitoramento Inteligente de Câmeras
+    </title>
+    <style>
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        line-height: 1.6;
+        color: #333;
+        max-width: 1000px;
+        margin: 0 auto;
+        padding: 20px;
+        background-color: #f9f9f9;
+      }
+
+      .header {
+        text-align: center;
+        padding: 20px;
+        background: linear-gradient(135deg, #2c3e50 0%, #3498db 100%);
+        color: white;
+        border-radius: 8px;
+        margin-bottom: 30px;
+      }
+
+      .content {
+        background: white;
+        padding: 30px;
+        border-radius: 8px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      }
+
+      h1,
+      h2,
+      h3 {
+        color: #2c3e50;
+      }
+
+      h1 {
+        font-size: 2.2em;
+        margin-bottom: 10px;
+      }
+
+      h2 {
+        border-bottom: 2px solid #3498db;
+        padding-bottom: 10px;
+        margin-top: 30px;
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 20px 0;
+      }
+
+      th,
+      td {
+        padding: 12px 15px;
+        text-align: left;
+        border-bottom: 1px solid #ddd;
+      }
+
+      th {
+        background-color: #3498db;
+        color: white;
+      }
+
+      tr:hover {
+        background-color: #f5f5f5;
+      }
+
+      .highlight {
+        background-color: #e74c3c;
+        color: white;
+        padding: 20px;
+        text-align: center;
+        border-radius: 8px;
+        margin: 30px 0;
+        font-size: 1.5em;
+        font-weight: bold;
+      }
+
+      .footer {
+        text-align: center;
+        margin-top: 40px;
+        font-size: 0.9em;
+        color: #7f8c8d;
+      }
+
+      .note {
+        background-color: #fff8e1;
+        padding: 15px;
+        border-left: 4px solid #ffc107;
+        margin: 15px 0;
+        border-radius: 4px;
+      }
+
+      .table-container {
+        width: 100%;
+      }
+
+      @media print {
+        body {
+          background-color: white;
+        }
+        .content {
+          box-shadow: none;
+        }
+      }
+
+      @media (max-width: 768px) {
+        body {
+          padding: 10px;
+        }
+        .header {
+          padding: 15px;
+        }
+        .content {
+          padding: 20px;
+        }
+        h1 {
+          font-size: 1.8em;
+        }
+        h2 {
+          font-size: 1.4em;
+        }
+        h3 {
+          font-size: 1.2em;
+        }
+        table {
+          font-size: 0.9em;
+        }
+        th,
+        td {
+          padding: 8px 6px;
+          word-wrap: break-word;
+        }
+
+        /* Scroll horizontal para tabelas em telas pequenas */
+        .table-container {
+          overflow-x: auto;
+          -webkit-overflow-scrolling: touch;
+        }
+
+        @media (max-width: 480px) {
+          table,
+          thead,
+          tbody,
+          th,
+          td,
+          tr {
+            display: block;
+          }
+          thead tr {
+            position: absolute;
+            top: -9999px;
+            left: -9999px;
+          }
+          tr {
+            border: 1px solid #ccc;
+            margin-bottom: 10px;
+            padding: 10px;
+            border-radius: 4px;
+            background: #f9f9f9;
+          }
+          td {
+            border: none;
+            border-bottom: 1px solid #eee;
+            position: relative;
+            padding: 8px 10px;
+            text-align: left;
+            display: block;
+            margin-bottom: 5px;
+          }
+          td:before {
+            content: attr(data-label);
+            display: block;
+            font-weight: bold;
+            color: #2c3e50;
+            margin-bottom: 3px;
+            font-size: 0.9em;
+          }
+          th {
+            background-color: #3498db;
+            color: white;
+            font-weight: bold;
+            padding: 10px;
+            margin-bottom: 5px;
+          }
+          th:before {
+            content: attr(data-label);
+            display: block;
+            font-weight: bold;
+            margin-bottom: 3px;
+            font-size: 0.9em;
+          }
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="header">
+      <h1>💼 Proposta Comercial</h1>
+      <p>Sistema de Monitoramento Inteligente de Câmeras</p>
+    </div>
+
+    <div class="content">
+      <h2>📘 Visão Geral do Projeto</h2>
+      <p>
+        O objetivo deste projeto é desenvolver uma
+        <strong>plataforma inteligente para monitoramento de câmeras</strong>
+        que utiliza <strong>inteligência artificial</strong> para identificar e
+        registrar automaticamente eventos importantes, como
+        <strong
+          >pessoas entrando, saindo ou sem equipamentos de segurança</strong
+        >.
+      </p>
+      <p>
+        Cada empresa terá acesso exclusivo ao sistema, podendo
+        <strong>cadastrar suas câmeras, escolher o que deseja monitorar</strong>
+        e <strong>acompanhar os resultados em tempo real</strong> por meio de um
+        <strong>painel visual simples e intuitivo</strong>.
+      </p>
+      <p>
+        O sistema também contará com <strong>alertas automáticos</strong>, que
+        serão enviados quando situações específicas forem detectadas (exemplo:
+        várias pessoas sem capacete em um intervalo curto de tempo).
+      </p>
+
+      <h2>🎯 Escopo do Projeto</h2>
+
+      <h3>🔹 1. Cadastro e Acesso</h3>
+      <ul>
+        <li>Sistema com login exclusivo por empresa.</li>
+        <li>
+          Cada empresa terá acesso apenas às suas próprias câmeras e
+          informações.
+        </li>
+        <li>
+          Área administrativa simples para gerenciar câmeras, eventos e alertas.
+        </li>
+      </ul>
+
+      <h3>🔹 2. Câmeras e Eventos</h3>
+      <ul>
+        <li>
+          Cadastro de câmeras com possibilidade de ativar ou desativar o
+          monitoramento.
+        </li>
+        <li>
+          Escolha das <strong>situações</strong> (ou “labels”) a acompanhar,
+          como:
+          <ul>
+            <li>Pessoas entrando;</li>
+            <li>Pessoas saindo;</li>
+            <li>Pessoas sem capacete;</li>
+            <li>Outros comportamentos conforme necessidade.</li>
+          </ul>
+        </li>
+        <li>
+          Acompanhamento contínuo das câmeras com
+          <strong>registro automático dos eventos detectados</strong>.
+        </li>
+      </ul>
+
+      <h3>🔹 3. Painel de Controle (Dashboard)</h3>
+      <ul>
+        <li>
+          Indicadores visuais (entradas/saídas, violações, tempo de atividade
+          das câmeras).
+        </li>
+        <li>Filtros por data, câmera ou tipo de evento.</li>
+        <li>Gráficos e métricas para facilitar a análise.</li>
+      </ul>
+
+      <h3>🔹 4. Alertas Automáticos</h3>
+      <ul>
+        <li>
+          Regras de alerta configuráveis (ex.: “5 pessoas sem capacete em 10
+          minutos”).
+        </li>
+        <li>
+          Envio automático de mensagens ao responsável (WhatsApp ou outro canal
+          definido).
+        </li>
+        <li>Registro de histórico dos alertas para análise posterior.</li>
+      </ul>
+
+      <h3>🔹 5. Relatórios e Histórico</h3>
+      <ul>
+        <li>Registro completo dos eventos detectados.</li>
+        <li>Filtros, pesquisa e exportação.</li>
+        <li>Base para futuras métricas e relatórios personalizados.</li>
+      </ul>
+
+      <h3>🔹 6. Infraestrutura e Entrega</h3>
+      <ul>
+        <li>
+          Entrega em formato <strong>SaaS (plataforma online)</strong>, sem
+          instalação local.
+        </li>
+        <li>Acesso pelo navegador, com dados protegidos e organizados.</li>
+        <li>Ambiente com logs, segurança de dados e backups automáticos.</li>
+      </ul>
+
+      <h2>📅 Cronograma Estimado (4 Meses)</h2>
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th>Mês</th>
+              <th>Entregas Principais</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-label="Mês"><strong>1º Mês</strong></td>
+              <td data-label="Entregas Principais">
+                Estrutura do sistema, cadastro e autenticação de empresas
+              </td>
+            </tr>
+            <tr>
+              <td data-label="Mês"><strong>2º Mês</strong></td>
+              <td data-label="Entregas Principais">
+                Módulos de câmeras, eventos e monitoramento automático
+              </td>
+            </tr>
+            <tr>
+              <td data-label="Mês"><strong>3º Mês</strong></td>
+              <td data-label="Entregas Principais">
+                Painel de controle, métricas e relatórios
+              </td>
+            </tr>
+            <tr>
+              <td data-label="Mês"><strong>4º Mês</strong></td>
+              <td data-label="Entregas Principais">
+                Alertas automáticos, testes finais e entrega do sistema
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>🕒 Esforço e Investimento</h2>
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th>Etapa</th>
+              <th>Estimativa de Horas</th>
+              <th>Valor (R$ 80/h)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-label="Etapa">Cadastro e acesso</td>
+              <td data-label="Estimativa de Horas">60 h</td>
+              <td data-label="Valor">R$ 4.800</td>
+            </tr>
+            <tr>
+              <td data-label="Etapa">Câmeras e eventos</td>
+              <td data-label="Estimativa de Horas">70 h</td>
+              <td data-label="Valor">R$ 5.600</td>
+            </tr>
+            <tr>
+              <td data-label="Etapa">Monitoramento inteligente</td>
+              <td data-label="Estimativa de Horas">110 h</td>
+              <td data-label="Valor">R$ 8.800</td>
+            </tr>
+            <tr>
+              <td data-label="Etapa">Painel e relatórios</td>
+              <td data-label="Estimativa de Horas">80 h</td>
+              <td data-label="Valor">R$ 6.400</td>
+            </tr>
+            <tr>
+              <td data-label="Etapa">Alertas automáticos</td>
+              <td data-label="Estimativa de Horas">50 h</td>
+              <td data-label="Valor">R$ 4.000</td>
+            </tr>
+            <tr>
+              <td data-label="Etapa">Interface e experiência do usuário</td>
+              <td data-label="Estimativa de Horas">60 h</td>
+              <td data-label="Valor">R$ 4.800</td>
+            </tr>
+            <tr>
+              <td data-label="Etapa">Infraestrutura e implantação</td>
+              <td data-label="Estimativa de Horas">30 h</td>
+              <td data-label="Valor">R$ 2.400</td>
+            </tr>
+            <tr>
+              <th data-label="Etapa">Total Estimado</th>
+              <th data-label="Estimativa de Horas">≈ 440 h</th>
+              <th data-label="Valor">💰 R$ 35.800,00</th>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>🧭 Duração e Entrega</h2>
+      <ul>
+        <li><strong>Prazo total:</strong> 4 meses</li>
+        <li>
+          <strong>Carga de trabalho:</strong> 8 horas diárias (equivalente a 440
+          horas totais)
+        </li>
+        <li>
+          <strong>Equipe:</strong> 3 desenvolvedores especializados (frontend,
+          backend e inteligência artificial)
+        </li>
+        <li>
+          <strong>Modelo de entrega:</strong> Online, com acompanhamento
+          quinzenal e reuniões de alinhamento de progresso.
+        </li>
+      </ul>
+
+      <h2>🤝 Observações Finais</h2>
+      <ul>
+        <li>
+          Entrega em formato <strong>modular e escalável</strong>, permitindo
+          futuras evoluções (ex.: reconhecimento de veículos, detecção de
+          objetos específicos, integrações internas).
+        </li>
+        <li>
+          Inclui <strong>30 dias de suporte pós-entrega</strong> para ajustes e
+          melhorias pontuais.
+        </li>
+        <li>
+          <strong>Valores não incluem</strong> custos de hospedagem, licenças ou
+          APIs externas de mensagens (como WhatsApp Business).
+        </li>
+      </ul>
+
+      <div class="highlight">
+        Total Estimado: R$ 35.800,00 &nbsp;•&nbsp; Prazo: 4 meses
+      </div>
+
+      <p><em>Proposta válida por 30 dias a partir da data de emissão</em></p>
+
+      <div class="footer">
+        <p>Emitido em: --/--/----</p>
+        <p>Responsável: Lexify Tech</p>
+        <p>Contato: contact@lexify.tech</p>
+        <img src="icon-black.png" alt="Logo" width="70px" height="70px">
+      </div>
+    </div>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const today = new Date();
+        const options = { day: "2-digit", month: "2-digit", year: "numeric" };
+        const dateString = today.toLocaleDateString("pt-BR", options);
+        const dateElements = document.querySelectorAll(".footer p:first-child");
+        if (dateElements.length > 0) {
+          dateElements[0].textContent = "Emitido em: " + dateString;
+        }
+      });
+    </script>
+  </body>
+</html>
